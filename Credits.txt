@@ -1,0 +1,12 @@
+The Fourth Story — sound edition
+The piano parts use Salamander Grand Piano V3 samples by Alexander Holm.
+https://archive.org/details/SalamanderGrandPianoV3
+Licensed under Creative Commons Attribution 3.0
+https://creativecommons.org/licenses/by/3.0/
+The samples were pitch-shifted, arranged, processed and mixed into new music for the project.
+The page, gear, rain, pencil, selection, elevator and closing sounds were synthesized for this project.
+Keep this credit with the audio when sharing the project.
+
+The Fourth Story • Written & designed by Ingrid Ruiz
+An English 1B project inspired by Tom King’s The Vision and Chimamanda Ngozi Adichie’s The Danger of a Single Story.
+Typefaces: Bangers, Oswald and Kalam. Open font licenses are included in fonts/.
